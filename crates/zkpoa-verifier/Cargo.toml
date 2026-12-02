@@ -1,0 +1,18 @@
+[package]
+name = "zkpoa-verifier"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+hex = "0.4"
+rand_core = { workspace = true, features = ["getrandom"] }
+serde_json.workspace = true
+zeroize = "1.8"
+zkpoa-core.workspace = true
+
+[dev-dependencies]
+assert_cmd.workspace = true
+tempfile.workspace = true

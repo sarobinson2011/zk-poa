@@ -1,0 +1,8 @@
+[package]
+name = "pii_regex"
+type = "bin"
+compiler_version = "=1.0.0"
+
+[dependencies]
+# v0.4.0 resolves to e105cdd5c79c222860d53c5dfdb8fa8012b291c0.
+poseidon = { git = "https://github.com/noir-lang/poseidon", tag = "v0.4.0" }

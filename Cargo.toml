@@ -1,0 +1,24 @@
+[workspace]
+members = ["crates/zkpoa-core", "crates/zkpoa-verifier", "crates/zkpoa-prover"]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+assert_cmd = "2.0"
+chrono = { version = "0.4", default-features = false, features = ["now"] }
+clap = { version = "4", features = ["derive"] }
+rand_core = { version = "0.6", default-features = false }
+serde_json = "1.0"
+tempfile = "3"
+zkpoa-core = { path = "crates/zkpoa-core" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

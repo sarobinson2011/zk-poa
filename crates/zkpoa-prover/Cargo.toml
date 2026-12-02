@@ -1,0 +1,18 @@
+[package]
+name = "zkpoa-prover"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+base64 = "0.22"
+chrono.workspace = true
+clap.workspace = true
+rand_core = { workspace = true, features = ["getrandom"] }
+serde_json.workspace = true
+zkpoa-core.workspace = true
+
+[dev-dependencies]
+assert_cmd.workspace = true
+stats_alloc = "0.1"
+tempfile.workspace = true
