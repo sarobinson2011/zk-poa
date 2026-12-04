@@ -6,7 +6,7 @@ license.workspace = true
 
 [dependencies]
 blake3 = { version = "1.8", features = ["pure", "zeroize"] }
-curve25519-dalek = { version = "4.1", features = ["zeroize", "rand_core"] }
+curve25519-dalek = { version = "5.1", features = ["zeroize", "rand_core"] }
 hex = "0.4"
 merlin = { version = "3.0", default-features = false }
 rand_core = { version = "0.6", default-features = false }
