@@ -1,8 +1,10 @@
-# NullTrace · zk-poa v0.2.0
+# NullTrace · zk-poa v0.2.1
 
 NullTrace is a Rust and Noir toolkit for authorised audit experiments. Its Rust tools check a zero-knowledge proof against a trusted reference commitment without receiving the underlying bytes. The Noir circuit attests that a private synthetic identifier matches a fixed pattern. [Release notes](RELEASE_NOTES.md)
 
 The Rust proof establishes knowledge of the scalar derived from the reference bytes. Claims about the source host, file path and time of access require independent evidence.
+
+Version 0.2.1 uses curve25519-dalek 5.1.0 and reads and writes the 0.2.0 commitment and proof format. For the affected build configurations in the previous release, see the [RustSec advisory](https://rustsec.org/advisories/RUSTSEC-2026-0620.html).
 
 ## Run an audit on a synthetic file
 

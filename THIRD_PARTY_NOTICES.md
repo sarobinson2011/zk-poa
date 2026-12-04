@@ -21,6 +21,7 @@ The licence expressions below come from the resolved Cargo package metadata. The
 | [base64](https://crates.io/crates/base64/0.22.1) | 0.22.1 | `MIT OR Apache-2.0` |
 | [bitflags](https://crates.io/crates/bitflags/2.13.2) | 2.13.2 | `MIT OR Apache-2.0` |
 | [blake3](https://crates.io/crates/blake3/1.8.9) | 1.8.9 | `CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception` |
+| [block-buffer](https://crates.io/crates/block-buffer/0.12.1) | 0.12.1 | `MIT OR Apache-2.0` |
 | [bstr](https://crates.io/crates/bstr/1.14.0) | 1.14.0 | `MIT OR Apache-2.0` |
 | [byteorder](https://crates.io/crates/byteorder/1.5.1) | 1.5.1 | `Unlicense OR MIT` |
 | [cc](https://crates.io/crates/cc/1.12.0) | 1.12.0 | `MIT OR Apache-2.0` |
@@ -34,17 +35,20 @@ The licence expressions below come from the resolved Cargo package metadata. The
 | [constant_time_eq](https://crates.io/crates/constant_time_eq/0.6.2) | 0.6.2 | `CC0-1.0 OR MIT-0 OR Apache-2.0` |
 | [cpufeatures](https://crates.io/crates/cpufeatures/0.2.17) | 0.2.17 | `MIT OR Apache-2.0` |
 | [cpufeatures](https://crates.io/crates/cpufeatures/0.3.1) | 0.3.1 | `MIT OR Apache-2.0` |
-| [curve25519-dalek](https://crates.io/crates/curve25519-dalek/4.1.3) | 4.1.3 | `BSD-3-Clause` |
+| [crypto-common](https://crates.io/crates/crypto-common/0.2.2) | 0.2.2 | `MIT OR Apache-2.0` |
+| [curve25519-dalek](https://crates.io/crates/curve25519-dalek/5.1.0) | 5.1.0 | `BSD-3-Clause` |
 | [curve25519-dalek-derive](https://crates.io/crates/curve25519-dalek-derive/0.1.1) | 0.1.1 | `MIT/Apache-2.0` |
 | [difflib](https://crates.io/crates/difflib/0.4.0) | 0.4.0 | `MIT` |
+| [digest](https://crates.io/crates/digest/0.11.3) | 0.11.3 | `MIT OR Apache-2.0` |
 | [errno](https://crates.io/crates/errno/0.3.15) | 0.3.15 | `MIT OR Apache-2.0` |
 | [fastrand](https://crates.io/crates/fastrand/2.5.0) | 2.5.0 | `Apache-2.0 OR MIT` |
-| [fiat-crypto](https://crates.io/crates/fiat-crypto/0.2.9) | 0.2.9 | `MIT OR Apache-2.0 OR BSD-1-Clause` |
+| [fiat-crypto](https://crates.io/crates/fiat-crypto/0.3.0) | 0.3.0 | `MIT OR Apache-2.0 OR BSD-1-Clause` |
 | [find-msvc-tools](https://crates.io/crates/find-msvc-tools/0.1.16) | 0.1.16 | `MIT OR Apache-2.0` |
 | [getrandom](https://crates.io/crates/getrandom/0.2.17) | 0.2.17 | `MIT OR Apache-2.0` |
 | [getrandom](https://crates.io/crates/getrandom/0.4.3) | 0.4.3 | `MIT OR Apache-2.0` |
 | [heck](https://crates.io/crates/heck/0.5.0) | 0.5.0 | `MIT OR Apache-2.0` |
 | [hex](https://crates.io/crates/hex/0.4.3) | 0.4.3 | `MIT OR Apache-2.0` |
+| [hybrid-array](https://crates.io/crates/hybrid-array/0.4.15) | 0.4.15 | `MIT OR Apache-2.0` |
 | [is_terminal_polyfill](https://crates.io/crates/is_terminal_polyfill/1.70.2) | 1.70.2 | `MIT OR Apache-2.0` |
 | [itoa](https://crates.io/crates/itoa/1.0.19) | 1.0.19 | `MIT OR Apache-2.0` |
 | [keccak](https://crates.io/crates/keccak/0.1.6) | 0.1.6 | `Apache-2.0 OR MIT` |
@@ -62,6 +66,7 @@ The licence expressions below come from the resolved Cargo package metadata. The
 | [quote](https://crates.io/crates/quote/1.0.47) | 1.0.47 | `MIT OR Apache-2.0` |
 | [r-efi](https://crates.io/crates/r-efi/6.0.0) | 6.0.0 | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` |
 | [rand_core](https://crates.io/crates/rand_core/0.6.4) | 0.6.4 | `MIT OR Apache-2.0` |
+| [rand_core](https://crates.io/crates/rand_core/0.10.1) | 0.10.1 | `MIT OR Apache-2.0` |
 | [regex-automata](https://crates.io/crates/regex-automata/0.4.19) | 0.4.19 | `MIT OR Apache-2.0` |
 | [rustc_version](https://crates.io/crates/rustc_version/0.4.1) | 0.4.1 | `MIT OR Apache-2.0` |
 | [rustix](https://crates.io/crates/rustix/1.1.6) | 1.1.6 | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` |
@@ -81,6 +86,7 @@ The licence expressions below come from the resolved Cargo package metadata. The
 | [termtree](https://crates.io/crates/termtree/0.5.1) | 0.5.1 | `MIT` |
 | [thiserror](https://crates.io/crates/thiserror/2.0.21) | 2.0.21 | `MIT OR Apache-2.0` |
 | [thiserror-impl](https://crates.io/crates/thiserror-impl/2.0.21) | 2.0.21 | `MIT OR Apache-2.0` |
+| [typenum](https://crates.io/crates/typenum/1.20.1) | 1.20.1 | `MIT OR Apache-2.0` |
 | [unicode-ident](https://crates.io/crates/unicode-ident/1.0.27) | 1.0.27 | `(MIT OR Apache-2.0) AND Unicode-3.0` |
 | [utf8parse](https://crates.io/crates/utf8parse/0.2.2) | 0.2.2 | `Apache-2.0 OR MIT` |
 | [wait-timeout](https://crates.io/crates/wait-timeout/0.2.1) | 0.2.1 | `MIT/Apache-2.0` |
